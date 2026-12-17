@@ -226,7 +226,7 @@ def main():
     src = None
     for name in sorted(os.listdir(ind)):
         p = os.path.join(ind, name)
-        if os.path.isfile(p):
+        if os.path.isfile(p) and name.endswith(".in"):
             src = name
             with open(p) as fh:
                 for line in fh:
